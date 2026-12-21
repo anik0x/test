@@ -1,0 +1,42 @@
+.container {
+    display: grid;
+    height:400px;
+    width:800px;
+    border: 1px solid black;
+    grid-template-columns:repeat(4, 1fr);
+    grid-template-areas:"header header header header"
+     "main main sidebar sidebar" "footer footer footer footer";
+     
+
+}
+
+.item {
+    height: 100px;
+    width: 500px;
+    border: 1px solid black;
+    background-color:BLUE;
+    text-align: center;
+    color: WHITE;
+    
+}
+.item1 {
+    grid-area:header;
+    background-color:aqua;
+    width: 800px;
+}
+.item2 {
+    grid-area:main;
+    background-color:orange;
+width: 200px;
+}
+.item3 {
+    grid-area:sidebar;
+    background-color:yellow;
+    
+width: 400px;
+}
+.item4 {
+    grid-area:footer;
+    background-color:green;
+width: 800px;
+}
